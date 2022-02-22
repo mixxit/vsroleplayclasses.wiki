@@ -5,3 +5,19 @@ This requires the vsroleplayraces and optionally vsroleplaychat subcomponents
 This mod is not guaranteed to be maintained and is just here for sharing
 
 This is built and runs on [our roleplaying server](https://www.vintagestoryservers.net/server-fall-of-an-empire-roleplay-server.15)
+
+## Making runic ink
+
+2 salt and honey in a barrel to make alum honey
+
+alum honey and 2 blueberryies in a barrel to make ink
+
+runes and a hammer to make crushed runes
+
+2 crushed rune and ink in a barrel to make runic ink
+
+clay to make an empty inkwell
+
+feather and inkwell to make inkwell and quill
+
+runic ink and an empty inkwell and quill in a barrel to make runic inkwell and quill
