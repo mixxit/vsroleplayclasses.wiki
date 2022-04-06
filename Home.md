@@ -21,3 +21,7 @@ clay to make an empty inkwell
 feather and inkwell to make inkwell and quill
 
 runic ink and an empty inkwell and quill in a barrel to make runic inkwell and quill
+
+## Making Spells
+
+In a scribes table insert a scroll and the runic inkwell and quills and stay on the screen until the scribing is complete
