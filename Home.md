@@ -31,3 +31,11 @@ In a scribes table insert a scroll and the runic inkwell and quills and stay on 
 Not all combinations are ready yet, if they are they will be craftable in the table
 
 Here are some example ones: https://github.com/mixxit/vsroleplayclasses/wiki/Example-Spells
+
+## Casting Spells
+
+Memorise 8 spells in your L button window
+
+You can cast a spell with ALT-1 to 8
+
+Once a spell is cast you can release it with right click (or shift right click to cast on self)
