@@ -25,3 +25,9 @@ runic ink and an empty inkwell and quill in a barrel to make runic inkwell and q
 ## Making Spells
 
 In a scribes table insert a scroll and the runic inkwell and quills and stay on the screen until the scribing is complete
+
+## Example Spell Combinations
+
+Not all combinations are ready yet, if they are they will be craftable in the table
+
+Here are some example ones: https://github.com/mixxit/vsroleplayclasses/wiki/Example-Spells
